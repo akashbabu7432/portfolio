@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-------font awesome------>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    
+      <!------  google fonts--->
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@100..900&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet">
+
+    <!----scroll animation--->
+
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+    <!----aos animation--->
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+
+
+    
+</head>
+<body>
+    <div class="container" id="container1">
+        <!---navigation bar-->
+        <nav>
+            <img class="LOGO" src="./assets/coding.png" alt="">
+            <ul type="none">
+                <li class="nav" ><a class="links" href="#home">HOME</a></li>
+                <li class="nav"><a class="links" href="#about">ABOUT</a></li>
+                <li class="nav"><a class="links" href="#skills">SKILLS</a></li>
+                <li class="nav"><a class="links" href="#contact1">CONTACTS</a></li>
+                
+            </ul>
+        </nav> 
+        <!--home-->
+        <section id="home">
+            <div class="details">
+                <h1 class="animate__animated animate__fadeInLeftBig" id="username">I'm Anna <span id="steel">Steel</span></h1>
+                <p id="content">This is my official portfolio to discribe all <br>
+                    details and work experience in web development</p>
+                <a id="download" href="./assets/lady.png"download>DOWNLOAD CV</a>
+            </div>
+            <div class="image">
+                <img class="imagegrp" id="yellow" src="./assets/back yellow.png" alt="yellow">
+                <img class="imagegrp" id="lady" src="./assets/lady.png" alt="blue"></img>
+            </div>
+
+            </div>
+        </section>
+
+        <!----about-->
+        <section id="about">
+            <div class="sectionhead">
+                <h1 class="mainhead">About me</h1>
+                <span class="subhead">Introduction</span>
+            </div> 
+            <div class="body">
+                <div data-aos="fade-right">
+                    <img  class="aboutimg" src="./assets/creative-life-story-work-all-about-me-790x590.webp" alt="kk">
+                </div>
+                <div class="paragraph">
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                        Quibusdam, quisquam. Quidem, quibusdam. Quisquam, quidem.
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                        Quibusdam, quisquam. Quidem, quibusdam. Quisquam, quidem.
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati tenetur modi, eos magnam odit voluptatibus voluptate in minus earum atque est? Ab officia asperiores magnam tempora corrupti pariatur? Amet, pariatur!
+                    </p>
+                    <div class="information">
+                        <div class="user">
+                            <i class="fa-solid fa-user-astronaut"></i>
+                            <span>ana steel</span>
+                        </div>
+                        <div class="user">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>7994209899</span>
+                        </div>
+                        <div class="user">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>anasteel@gmail.com</span>
+                        </div>
+                    </div>
+
+
+                </div>
+               
+
+            </div>
+        </section>
+
+        <!---skills-->
+
+        <section id="skills">
+            <div class="sectionhead">
+                <h1 class="mainhead">SKILLS</h1>
+                <span class="subhead">MY SKILLS</span>
+            </div>  
+            <div class="skillcontent">
+                <div class="progressbar">
+                    <!----------------html------------------->
+                    <div  class="bars">
+                        <h3 class="barhead">HTML</h3>
+                        <span class="barpercent">92%</span>
+                        <div class="basebar"></div>
+                        <div data-aos="fade-left" class="htmlbar basebar"></div>
+                       
+                    </div>
+
+                    <!-----------------css----->
+                    <div class="bars">
+                        <h3 class="barhead">CSS</h3>
+                        <span class="barpercent">82%</span>
+                        <div class="basebar"></div>
+                        <div data-aos="fade-left" class="cssbar basebar"></div>
+
+                    </div>
+                    <!---------------------js----->
+                      <div class="bars">
+                        <h3 class="barhead">JS</h3>
+                        <span class="barpercent">72%</span>
+                        <div class="basebar"></div>
+                        <div data-aos="fade-left" class="jsbar basebar"></div>
+
+                    </div>
+                    <!----------------------react----->
+                      <div class="bars">
+                        <h3 class="barhead">REACT</h3>
+                        <span class="barpercent">62%</span>
+                        <div class="basebar"></div>
+                        <div data-aos="fade-left" class="reactbar basebar"></div>
+
+                    </div>
+
+
+                </div>
+                <div data-aos="fade-left" class="skillimage">
+                    <img id="myskillimg" src="./assets/skills.png" alt="skill">
+                </div>
+            </div>
+        </section>
+        <!-----contact-->
+        <section class="contact" id="contact1">
+            <div class="sectionhead">
+                <h1 class="mainhead">CONTACTS</h1>
+                <span class="subhead">MY CONTACTS</span>
+            </div>
+            <div class="contactICONS">
+                <!---------LINKEDIN--> 
+                <div class="icon">
+                    <a href="https://fontawesome.com/search?q=TWITTER&o=r" target="_blank"><i class="fa-brands fa-linkedin-in brands"></i></a>
+                </div>
+                <!---------GITHUB-->
+                <div class="icon">
+                    <a href="https://fontawesome.com/search?q=TWITTER&o=r" target="_blank"><i class="fa-brands fa-github brands"></i></a>
+                </div>
+                <!---------WHATSAPP--->
+                <div class="icon">
+                    <a href="https://fontawesome.com/search?q=TWITTER&o=r" target="_blank"><i class="fa-brands fa-whatsapp brands"></i></a>
+                </div>
+                <!---------X--->
+                <div class="icon">
+                    <a href="https://fontawesome.com/search?q=TWITTER&o=r" target="_blank"><i class="fa-brands fa-x-twitter brands"></i></a>
+                </div>
+            </div>
+        </section>
+        <!---------footer----->
+        <footer>
+            <p id="copyright"> &copy; My Portfolio Website - July 2024, All Rights Reserved to &reg; Anasteel</p>
+            <div class="icon uparrow">
+                <a href="#container1"><i class="fa-solid fa-angle-up"></i></a>
+            </div>
+        </footer>
+    </div>
+    
+</body>
+<script>
+  AOS.init();
+</script>
+
+
+
+
+</html>

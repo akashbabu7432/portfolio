@@ -1,0 +1,278 @@
+
+*{
+    margin: 0px;
+    font-family: "Libertinus Serif", serif;
+    box-sizing: border-box;
+
+}
+@font-face{
+    font-family: "por";
+    src: url(./fonts/LAMCHO.ttf);
+}
+
+#container{
+    width: 100vh;
+    height: 100vh;
+    position: relative;
+}
+
+.LOGO{
+    width: 80PX;
+    height: 80px;
+    margin-left: 20px;
+    margin-top: 20px;
+
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul{
+    display: flex;
+    gap: 30px;
+    
+    
+}
+
+.links{
+    font-family: por;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    background-color: rgb(0, 0, 0);
+    padding: 5px;
+    border-radius: 5px;
+
+}
+.links:hover{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+}
+.links:active{
+    background-color: rgb(255, 255, 255);
+    color: rgb(255, 2, 2);
+}
+.details{
+    margin: 13% 0px 0px 8%;
+}
+#username{
+    font-family: por;
+    font-size: 30px;
+    color: rgb(0, 0, 0);
+}
+
+#steel{
+    color: rgb(255, 170, 0);
+    font-family: por;
+}
+#content{
+    line-height: 2;
+}
+#download{
+    display: inline-block;
+
+    background-color: rgb(0, 0, 0);
+    color: aliceblue;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+.image{
+    width: 45%;
+    height: 75%;
+    position: absolute;
+    right: 30px;
+    bottom: 0px;
+
+    
+}
+.imagegrp{
+    position: absolute;
+    height: 100%;
+    bottom: 0px;
+    left: 50%;
+    transform: translate(-50%);
+    transition: bottom 1s,left 1s;
+    
+
+    
+}
+.image:hover #yellow{
+    bottom: 20%;
+}
+.image:hover #lady{
+    left: 30%;
+}
+#about{
+    margin:18% 10% 0% 8%;
+}
+.sectionhead{
+    text-align: center;
+}
+.mainhead{
+    font-size: 250%;
+}
+.subhead{
+    font-size: 150%;
+    color:violet ;
+}
+
+.body{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+.aboutimg{
+    width: 80%;
+}
+
+.paragraph{
+    font-size: 120%;
+    text-align: justify;
+
+}
+.information{
+    margin-top: 1.5rem;
+}
+.user{
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+.user>span{
+    margin-left: 1rem;
+}
+#skills{
+    margin: 8% 8% 0px 8%;
+}
+#myskillimg{
+    width: 90%;
+    
+}
+.skillcontent{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: -10px;
+    align-items: center;
+}
+.bars{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0px;
+    position: relative;
+    
+} 
+.barhead,.barpercent{
+    font-size: 1.2rem;
+    font-weight: 500;
+
+
+}
+.basebar{
+    height: 10px;
+    width: 100%;
+    background-color: #000000;
+    border-radius: 5px;
+    position: absolute;
+    bottom: 0px;
+    
+
+}
+.htmlbar{
+    width: 92%;
+    background-color: #ffa600;
+}
+.cssbar{
+    width: 82%;
+    background-color: #ffa600;
+}
+.jsbar{
+    width: 72%;
+    background-color: #ffa600;
+}
+.reactbar{
+    width: 62%;
+    background-color: #ffa600;
+}
+
+
+
+
+.contact{
+    margin: 0px 8% ;
+    
+}
+.contactICONS{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5%;
+    
+}
+.icon{
+    /* border: solid; */
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px 2%;
+}
+.icon:hover{
+    background-image: linear-gradient(45deg, #ef9b01, #fbff00, rgb(226, 147, 0));
+}
+.brands{
+    color: #000000;
+    font-size: 30px;
+    
+}
+.icon:hover .brands{
+    color: white;
+    animation: rotate 1s ease-in-out infinite;
+}
+@keyframes rotate {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+    
+}
+footer{
+    margin: 2%;
+    
+}
+#copyright{
+    font-weight: 600;
+    text-align: center;
+    
+
+}
+.uparrow{
+    float: right;
+    margin: -40px 30px 30px 0px;
+}
+html{
+    scroll-behavior: smooth;
+
+}
+::-webkit-scrollbar  {
+    width: 10px;
+    border-radius: 10px;
+
+}
+::-webkit-scrollbar-thumb{
+    background-image: linear-gradient(45deg, #ef0101, #fbff00, rgb(226, 147, 0));
+    border-radius: 10px;
+
+}
+
